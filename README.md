@@ -1,4 +1,4 @@
-# 🛡️ Distributed Deep Packet Inspection (DPI) System
+# Distributed Deep Packet Inspection (DPI) System
 
 Sistema distribuito in tempo reale per l'intercettazione, il filtraggio, il riassemblaggio e l'analisi forense del traffico di rete (DPI), sviluppato come progetto per la materia APL del CdL in Ingegneria Informatica Magistrale presso l'Università degli studi di Catania.
 
@@ -57,5 +57,12 @@ La gestione dell'intera infrastruttura è centralizzata tramite Docker Compose.
 * **Pannello KPI di Telemetria:** Monitoraggio costante del traffico totale analizzato, delle minacce rilevate e della latenza end-to-end calcolata dal modulo di performance in Python.
 
 ## Autori
-* Giorgia Arena - Python e Go
-* Alessio Tornabene - C++
+
+Progetto svolto in coppia con [Giorgia Arena](https://github.com/ArenaGiorgia) per il corso APL. 
+### Contributi di Alessio Tornabene
+
+- Modulo C++ (Packet Sniffer): cattura multithread dei pacchetti e inoltro al router Go (`sensor-cpp`)
+- Definizione dei timestamp e del formato dei messaggi protobuf scambiati con il router Go
+- Configurazione tramite file `.env`
+
+Il resto del sistema è stato sviluppato insieme.
