@@ -17,3 +17,5 @@ env/
 # Varie e OS
 .DS_Store
 .vscode/
+# Log generati dall'esecuzione
+logs/*.log
